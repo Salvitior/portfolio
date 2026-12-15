@@ -1,0 +1,124 @@
+/* =========================================================
+   estilos.css · Portfolio de Salva Carbonell Rosales
+   Hoja de estilos base, enlazada en todas las páginas
+   ========================================================= */
+
+/* ===== VARIABLES ===== */
+:root {
+    /* Colores */
+    --color-principal: hsl(218, 69%, 38%);        /* azul del avatar */
+    --color-principal-claro: hsl(218, 69%, 93%);  /* el mismo azul, más claro (fondo del header) */
+    --color-acento: #c2410c;                      /* naranja oscuro para detalles */
+    --color-fondo: #fafafa;
+    --color-texto: #1f2933;
+    --color-borde: #d9dee5;
+
+    /* Tipografía */
+    --fuente-texto: "Segoe UI", Arial, sans-serif;
+    --fuente-titulos: Georgia, "Times New Roman", serif;
+
+    /* Tamaños */
+    --tam-texto: 1rem;
+    --tam-titulo: 2.5rem;
+}
+
+/* ===== BASE ===== */
+body {
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    font-family: var(--fuente-texto);
+    font-size: var(--tam-texto);
+    line-height: 1.6;
+    max-width: 60rem;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* ===== TÍTULOS ===== */
+h1,
+h2,
+h3 {
+    color: var(--color-principal);
+    font-family: var(--fuente-titulos);
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: var(--tam-titulo);
+}
+
+h2 {
+    font-size: 1.75rem;
+    border-bottom: 2px solid var(--color-acento);
+    padding-bottom: 0.25rem;
+}
+
+h3 {
+    font-size: 1.25rem;
+}
+
+/* ===== ENLACES ===== */
+a {
+    color: var(--color-principal);
+}
+
+a:hover {
+    color: var(--color-acento);
+}
+
+/* ===== CABECERA Y MENÚ ===== */
+header {
+    background-color: var(--color-principal-claro);
+    padding: 1rem 1.5rem;
+    margin-bottom: 2rem;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav li {
+    display: inline;
+    margin-right: 1rem;
+}
+
+nav a {
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav a[aria-current="page"] {
+    color: var(--color-acento);
+    text-decoration: underline;
+}
+
+/* ===== CONTENIDO ===== */
+blockquote {
+    border-left: 4px solid var(--color-acento);
+    margin-left: 0;
+    padding-left: 1rem;
+    font-style: italic;
+}
+
+.proyecto {
+    border: 1px solid var(--color-borde);
+    background-color: white;
+    padding: 0 1rem 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.proyecto h3 {
+    color: var(--color-acento);
+}
+
+/* ===== PIE DE PÁGINA ===== */
+footer {
+    border-top: 1px solid var(--color-borde);
+    margin-top: 2rem;
+}
+
+footer p {
+    font-size: 0.9rem;
+    text-align: center;
+}
